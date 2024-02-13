@@ -1,4 +1,4 @@
-[Back](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Set-top%20boxes)
+[Back](https://github.com/24i/fokuson-developer-portal/wiki/Set-top%20boxes)
 
 
 Introduction
@@ -11,7 +11,7 @@ This tutorial will guide you through the steps that are necessary to create your
 Prerequisites
 -------------
 -   Clone your widgets-customer repository. You can find more information on how to get started in the README file of the repository.
-- A widget in which we will create the tile. You can read a tutorial on how to create a new widget (we chose revo for this tutorial) [here](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Widget%20development%20-%20Media%20info%20demo%20widget) and [here](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/How%20to%20build%20and%20deploy%20a%20widget%20in%20ITV%20Administration%20console) on how to deploy one.
+- A widget in which we will create the tile. You can read a tutorial on how to create a new widget (we chose revo for this tutorial) [here](https://github.com/24i/fokuson-developer-portal/wiki/Widget%20development%20-%20Media%20info%20demo%20widget) and [here](https://github.com/24i/fokuson-developer-portal/wiki/How%20to%20build%20and%20deploy%20a%20widget%20in%20ITV%20Administration%20console) on how to deploy one.
 - WhatsOn widget needs to be deployed in order to be able to initiate tiles
 - One or more template images for the tile, basically an image for the tile's layout
 - Mootools framework is used in some parts of the tutorial. A brief explanation will be given. [Here](https://mootools.net/core/docs/1.6.0) you can read the full documentation.
@@ -151,7 +151,7 @@ The `<tile>` tag must or may contain:
 
 * one optional `<configurations>` tag. Here, we are choosing to add no configuration because we will talk later about how to add configuration and we will provide an explanation about the different parameters. 
 
-* one `<navigationType>` tag which can take two options, REMOTE for set-top boxes and TOUCH for multiscreen. We are choosing REMOTE as we will cover multiscreen in a different [tutorial](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Create%20a%20simple%20multi-screen%20tile).
+* one `<navigationType>` tag which can take two options, REMOTE for set-top boxes and TOUCH for multiscreen. We are choosing REMOTE as we will cover multiscreen in a different [tutorial](https://github.com/24i/fokuson-developer-portal/wiki/Create%20a%20simple%20multi-screen%20tile).
 
 Every time that a change in Descriptor.xml is made ie. adding configuration or a new tile, the widget need to be rebuild. Next you need to delete it and re-deployed in the ITV administration console. When this is done you should be able to add your new tile in a WhatsOn view under the tab `STB`. If a tile was already in a view then a change was made and the widget was rebuilt, in order to see that change you need to remove it from the view and add it again.
 
@@ -470,6 +470,6 @@ In the picture below we can see the same tile used with different configurations
 
 ![three.jpg](https://bitbucket.org/repo/zXXabno/images/2831029108-three.jpg)
 
-The widget with a tile that we created can be found in the widget creator [script](https://bitbucket.org/nordija/fokuson-widget-creator/src/master/readme.md). The type you need to choose is `Tile`. Then of course it needs to be deployed. This code can be used as a template that you can use to build your own widget with tile.
+The widget with a tile that we created can be found in the widget creator [script](https://github.com/24i/fokuson-widget-creator/src/master/readme.md). The type you need to choose is `Tile`. Then of course it needs to be deployed. This code can be used as a template that you can use to build your own widget with tile.
 
 [Back to Top](#markdown-header-introduction)

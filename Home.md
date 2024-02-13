@@ -12,25 +12,25 @@ Moreover you will find the API documentation for the fokusOn components and serv
 
 You will also find step-by-step tutorials on how to develop widgets and other features that will help you get started even faster. In addition to that you will get the code for different demo widgets that you can use as a reference to help you build your own.
 
-You can raise [issues](https://bitbucket.org/nordija/fokuson-developer-portal/issues), suggest improvements, provide feedback and contribute code and documentation back to us. 
+You can raise [issues](https://github.com/24i/fokuson-developer-portal/issues), suggest improvements, provide feedback and contribute code and documentation back to us. 
 
 ---
 
-* [Get started](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Getstarted)
+* [Get started](https://github.com/24i/fokuson-developer-portal/wiki/Getstarted)
 
-* [Useful stuff to read](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Useful%20stuff%20to%20read)
+* [Useful stuff to read](https://github.com/24i/fokuson-developer-portal/wiki/Useful%20stuff%20to%20read)
 
-* [API Documentation](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Documentation)
+* [API Documentation](https://github.com/24i/fokuson-developer-portal/wiki/Documentation)
 
-* [Demo widget - Repo](https://bitbucket.org/nordija/nordija-development-resources/src/master/)
+* [Demo widget - Repo](https://github.com/24i/nordija-development-resources/src/master/)
 
-* [Tools](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Tools)
+* [Tools](https://github.com/24i/fokuson-developer-portal/wiki/Tools)
 
-* [Tutorials](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Tutorials)
+* [Tutorials](https://github.com/24i/fokuson-developer-portal/wiki/Tutorials)
 
-* [Apple TV](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Apple%20TV)
+* [Apple TV](https://github.com/24i/fokuson-developer-portal/wiki/Apple%20TV)
 
-* [Revo 2.5 Theming](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Revo%202.5%20Theming)
+* [Revo 2.5 Theming](https://github.com/24i/fokuson-developer-portal/wiki/Revo%202.5%20Theming)
 
 
 

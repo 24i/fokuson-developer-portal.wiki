@@ -1,4 +1,4 @@
-[Back](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Home)
+[Back](https://github.com/24i/fokuson-developer-portal/wiki/Home)
 
 # Tools #
 
@@ -8,6 +8,6 @@ The tools are included in the customer specific Bitbucket repository that is pro
 
 But you are free to take a look at the different tools.
         
-* [Dev-Proxy](https://bitbucket.org/nordija/fokuson-dev-proxy/src/master/)
-* [Dev-server](https://bitbucket.org/nordija/fokuson-widget-dev-server/src/master/)
-* [Create-widget](https://bitbucket.org/nordija/fokuson-widget-creator/src/master/)
+* [Dev-Proxy](https://github.com/24i/fokuson-dev-proxy/src/master/)
+* [Dev-server](https://github.com/24i/fokuson-widget-dev-server/src/master/)
+* [Create-widget](https://github.com/24i/fokuson-widget-creator/src/master/)

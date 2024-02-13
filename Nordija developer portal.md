@@ -4,25 +4,25 @@ Welcome to the Nordija Developer Portal.
 
 Here you will find everything needed to get started and keep you running on you own software development efforts on top of the fokusOn platform. 
 
-You can raise [issues](https://bitbucket.org/nordija/fokuson-developer-portal/issues), suggest improvements, provide feedback and contribute code and documentation back to Nordija. 
+You can raise [issues](https://github.com/24i/fokuson-developer-portal/issues), suggest improvements, provide feedback and contribute code and documentation back to Nordija. 
 
 ---
 
-[See **you** at NDC](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Nordija%20developer%20conference).
+[See **you** at NDC](https://github.com/24i/fokuson-developer-portal/wiki/Nordija%20developer%20conference).
 
 ---
 
-* [Get started](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Getstarted)
+* [Get started](https://github.com/24i/fokuson-developer-portal/wiki/Getstarted)
 
-* [API Documentation](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Documentation)
+* [API Documentation](https://github.com/24i/fokuson-developer-portal/wiki/Documentation)
 
-* [Demo widget - Repo](https://bitbucket.org/nordija/nordija-development-resources/src/master/)
+* [Demo widget - Repo](https://github.com/24i/nordija-development-resources/src/master/)
 
-* [Tools](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Tools)
+* [Tools](https://github.com/24i/fokuson-developer-portal/wiki/Tools)
 
-* [Useful stuff to read](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Useful%20stuff%20to%20read)
+* [Useful stuff to read](https://github.com/24i/fokuson-developer-portal/wiki/Useful%20stuff%20to%20read)
 
-* [Tutorials](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Tutorials)
+* [Tutorials](https://github.com/24i/fokuson-developer-portal/wiki/Tutorials)
 
 
 

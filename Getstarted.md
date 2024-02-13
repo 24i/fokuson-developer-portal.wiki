@@ -1,4 +1,4 @@
-[Back](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Home)
+[Back](https://github.com/24i/fokuson-developer-portal/wiki/Home)
 
 
 # Getting started #
@@ -37,7 +37,7 @@ As a member of the NDP you get your widgets delivered both on FTP and in the Cus
 If you have created or changed code, skin or translations that you think is relevant for Nordija or others in upcoming versions of widgets, you can provide the change back to Nordija through a Pull Request (PR) on your customer repository. 
 
 The diagram below displays the flow of source code/widget from Nordija to you and back.
-The middle and lower part of the diagram is equal to the one on the Getting Started [page](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Getstarted).
+The middle and lower part of the diagram is equal to the one on the Getting Started [page](https://github.com/24i/fokuson-developer-portal/wiki/Getstarted).
 
 To top shows the flow of a Pull Request from the Customer forked repository and back to the Customer repository. From the Customer repository Nordija will make a Pull Request and merge the changed code into the Nordija Widgets repository. From then on the future builds of the Nordija Widgets repository will contain the code changes both in the zip on the FTP and in the Customer repository. 
 
@@ -83,7 +83,7 @@ We have split the documentation in to 3 groups.
 ### Api documentation ###
 We try to gather all the relevant documentation for the fokusOn components and services in one place.
 
-The documentation can be found [here](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Documentation)
+The documentation can be found [here](https://github.com/24i/fokuson-developer-portal/wiki/Documentation)
     
 ### Tutorials and How to's ###
 
@@ -92,12 +92,12 @@ We are building a library of tutorials and How to's.
 
 If you are missing a tutorial or have an idea for one. Then please rise an issue in the left menu under "Issues"   
 
-The tutorials can be found [here](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Tutorials)
+The tutorials can be found [here](https://github.com/24i/fokuson-developer-portal/wiki/Tutorials)
 
 ### Demo widgets repository ###
 
 With the NDP you get access to a repository with a set of demo widget.
 
-The repository can be found [here](https://bitbucket.org/nordija/nordija-development-resources/src/master/)
+The repository can be found [here](https://github.com/24i/nordija-development-resources/src/master/)
 
 [Back to Top](#markdown-header-getting-started)

@@ -1,6 +1,6 @@
-[Back](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Set-top%20boxes)
+[Back](https://github.com/24i/fokuson-developer-portal/wiki/Set-top%20boxes)
 [Find the code here](https://bitbucket.org/nordija/widget-intro-workshop-multiscreen/src/master/widgets/multi-screen/MediaInfoResponsiveDemoWidget/)
-[download](https://bitbucket.org/nordija/fokuson-developer-portal/downloads/nordija-fokuson-developer-portal-959550e18065.zip)
+[download](https://github.com/24i/fokuson-developer-portal/downloads/nordija-fokuson-developer-portal-959550e18065.zip)
 
 Introduction
 ------------
@@ -61,13 +61,13 @@ The easiest way to start developing a new widget, is by creating one through the
 
 2.  To start the widget creator script run: `npm run create`.
 
-3.  Follow the instructions and read [here](https://bitbucket.org/nordija/fokuson-widget-creator/src/master/readme.md) for more details. 
+3.  Follow the instructions and read [here](https://github.com/24i/fokuson-widget-creator/src/master/readme.md) for more details. 
 
 4.  For this example we will choose `Revo` because we will use some Revo components.
 
 5.  For this example we will use `MediaInfoDemoWidget` as widget's name and  `revo-demo-widgets` for its package.
 
-6. Once the widget is created it needs to be built and deployed. Read instructions [here](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/How%20to%20build%20and%20deploy%20a%20widget%20in%20ITV%20Administration%20console).
+6. Once the widget is created it needs to be built and deployed. Read instructions [here](https://github.com/24i/fokuson-developer-portal/wiki/How%20to%20build%20and%20deploy%20a%20widget%20in%20ITV%20Administration%20console).
 
 After taking these steps, the widget will have been created and you can find it in its own folder inside the `revo-demo-widgets` folder.
 

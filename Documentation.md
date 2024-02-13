@@ -1,4 +1,4 @@
-[Back](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Home)
+[Back](https://github.com/24i/fokuson-developer-portal/wiki/Home)
 
 # Documentation #
 

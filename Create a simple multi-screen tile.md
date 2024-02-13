@@ -1,4 +1,4 @@
-[Back](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Multiscreen)
+[Back](https://github.com/24i/fokuson-developer-portal/wiki/Multiscreen)
 
 Introduction
 ------------
@@ -10,7 +10,7 @@ This tutorial will guide you through the steps that are necessary to create your
 Prerequisites
 -------------
 -   Clone your widgets-customer repository. You can find more information on how to get started in the README file of the repository.
-- A widget in which we will create the tile. You can read a tutorial on how to create a new multiscreen widget [here](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Widget%20development%20-%20Creating%20a%20multi-screen%20widget%20from%20scratch) and [here](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/How%20to%20build%20and%20deploy%20a%20widget%20in%20ITV%20Administration%20console) on how to deploy one.
+- A widget in which we will create the tile. You can read a tutorial on how to create a new multiscreen widget [here](https://github.com/24i/fokuson-developer-portal/wiki/Widget%20development%20-%20Creating%20a%20multi-screen%20widget%20from%20scratch) and [here](https://github.com/24i/fokuson-developer-portal/wiki/How%20to%20build%20and%20deploy%20a%20widget%20in%20ITV%20Administration%20console) on how to deploy one.
 - WhatsOn widget needs to be deployed in order to be able to initiate tiles
 - One or more template images for the tile, basically an image for the tile's layout
 
@@ -75,7 +75,7 @@ DemoTileResponsiveWidget/
 
 ## 2. Descriptor.xml ##
 
-The first file we are editing is the `Descriptor.xml` file. A full explanation about this file and what needed to be added can be found in section 2 in [this](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Create%20a%20simple%20tile%20for%20set-top%20box) tutorial for creating a tile for set-top boxes. The final version of the file can be seen below. Note that what differs in the descriptor files of the tiles is that in the tile for set-top boxes the `navigationType` is set to REMOTE whereas in the responsive one is set to TOUCH.
+The first file we are editing is the `Descriptor.xml` file. A full explanation about this file and what needed to be added can be found in section 2 in [this](https://github.com/24i/fokuson-developer-portal/wiki/Create%20a%20simple%20tile%20for%20set-top%20box) tutorial for creating a tile for set-top boxes. The final version of the file can be seen below. Note that what differs in the descriptor files of the tiles is that in the tile for set-top boxes the `navigationType` is set to REMOTE whereas in the responsive one is set to TOUCH.
 
 
 ```
@@ -261,7 +261,7 @@ Similarly, to the respective file for the non responsive widgets we have four ma
 
 1. `renderTemplate` This function renders the template for the tile as it was defined in the descriptor file. The first time it calls the renderDemoTileResponsiveTemplate to create the React element while after it is used for updating.
 
-2. `renderDemoTileResponsiveTemplate`: This is the function in which we are setting up our template similarly to the `setupTemplate` function for [set-top boxes](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Create%20a%20simple%20tile%20for%20set-top%20box), where we are adding the html to draw the structure of the tile. Instead of adding html, since we are working in React, we are loading the jsx code for the tile which produces React elements.
+2. `renderDemoTileResponsiveTemplate`: This is the function in which we are setting up our template similarly to the `setupTemplate` function for [set-top boxes](https://github.com/24i/fokuson-developer-portal/wiki/Create%20a%20simple%20tile%20for%20set-top%20box), where we are adding the html to draw the structure of the tile. Instead of adding html, since we are working in React, we are loading the jsx code for the tile which produces React elements.
 
 3. `isTemplateValid`: This function returns always true but is mandatory to be in the code. It can be used to check the validity of the template.
 
@@ -297,6 +297,6 @@ The file tile for multiscreen can be seen below.
 
 This is a stateless tile and remains unchanged. You can start by this simple static template and you can build it up by adding extra functionality or styling.
 
-The responsive widget with a tile that we created can be found in the widget creator [script](https://bitbucket.org/nordija/fokuson-widget-creator/src/master/readme.md). The type you need to choose is `React-tile`. Then of course it needs to be deployed. This code can be used as a template that you can use to build your own responsive widget with tile.
+The responsive widget with a tile that we created can be found in the widget creator [script](https://github.com/24i/fokuson-widget-creator/src/master/readme.md). The type you need to choose is `React-tile`. Then of course it needs to be deployed. This code can be used as a template that you can use to build your own responsive widget with tile.
 
 [Back to Top](#markdown-header-introduction)

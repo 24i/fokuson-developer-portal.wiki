@@ -1,4 +1,4 @@
-[Back](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Multiscreen)
+[Back](https://github.com/24i/fokuson-developer-portal/wiki/Multiscreen)
 
 ### Introduction
 
@@ -48,10 +48,10 @@ http://hudson.nordija.dk/client-doc/widget-api/
 1. Empty widget
 -------------------
 
-You can start creating your responsive widget by creating one through the Widget [Creator](https://bitbucket.org/nordija/fokuson-widget-creator/src/master/readme.md).
+You can start creating your responsive widget by creating one through the Widget [Creator](https://github.com/24i/fokuson-widget-creator/src/master/readme.md).
 
 1.  Go to the widgets directory and run `npm run create`. In this example we are creating a widget named MediaInfoResponsiveDemoWidget and the package we are choosing is the demo-widgets.
-2.  Choose the type of the widget to be React and for resolution choose responsive. You can find the widget you just created in its own folder inside the folder named by the package of you choice. In our case the widget is located in a folder called demo-widgets. Once you widget is created it needs to be built and uploaded to the ITV administration console. You can find more information on how to do that [here](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/How%20to%20build%20and%20deploy%20a%20widget%20in%20ITV%20Administration%20console).
+2.  Choose the type of the widget to be React and for resolution choose responsive. You can find the widget you just created in its own folder inside the folder named by the package of you choice. In our case the widget is located in a folder called demo-widgets. Once you widget is created it needs to be built and uploaded to the ITV administration console. You can find more information on how to do that [here](https://github.com/24i/fokuson-developer-portal/wiki/How%20to%20build%20and%20deploy%20a%20widget%20in%20ITV%20Administration%20console).
                                                
 
 ------------------------------------  

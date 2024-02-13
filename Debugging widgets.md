@@ -9,4 +9,4 @@ Here is a video of how to check if the dependencies that the widget requireded a
 
 
 ## Widget checklist ##
-[Link to the widget checklist page](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Widget%20development%20checklist)
+[Link to the widget checklist page](https://github.com/24i/fokuson-developer-portal/wiki/Widget%20development%20checklist)

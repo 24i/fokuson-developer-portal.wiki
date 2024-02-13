@@ -1,10 +1,10 @@
-[Back](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Useful%20stuff%20to%20read)
+[Back](https://github.com/24i/fokuson-developer-portal/wiki/Useful%20stuff%20to%20read)
 
 # Widgets Basics #
 
 ## Introduction ##
 
-The frontend of [fokusOn](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/The%20fokusOn%20platform) is dynamic and changes from operator to operator and can be also different across different devices. This is achieved because it consists of widgets.
+The frontend of [fokusOn](https://github.com/24i/fokuson-developer-portal/wiki/The%20fokusOn%20platform) is dynamic and changes from operator to operator and can be also different across different devices. This is achieved because it consists of widgets.
 
 A widget is a small independent component which in concert with others make up the frontend application. 
 For example we can see in the picture below that this specific UI is composed of four widgets which provide access to menus, live tv etc.
@@ -49,7 +49,7 @@ DemoWidget/
       720p/
         DemoWidget.css
 ```
-In the highlighted area above we can see the file structure of a non-responsive widget. All widgets contain a ` descriptor.xml` file which contains all the widget's necessary metadata for its deployment. If you create a widget using the widget creator [script](https://bitbucket.org/nordija/fokuson-widget-creator/src/master/), this file - and all the other files - are automatically created and you probably won't need to change it. It is important to mention that the name in the descriptor must match the name of the main `.js` file.
+In the highlighted area above we can see the file structure of a non-responsive widget. All widgets contain a ` descriptor.xml` file which contains all the widget's necessary metadata for its deployment. If you create a widget using the widget creator [script](https://github.com/24i/fokuson-widget-creator/src/master/), this file - and all the other files - are automatically created and you probably won't need to change it. It is important to mention that the name in the descriptor must match the name of the main `.js` file.
 
  `   <name>TestWidget</name> ==> TestWidget.js`
 

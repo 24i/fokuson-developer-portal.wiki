@@ -1,4 +1,4 @@
-[Back](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Useful%20stuff%20to%20read)
+[Back](https://github.com/24i/fokuson-developer-portal/wiki/Useful%20stuff%20to%20read)
 
 # Discover (former WhatsOn) #
 
@@ -31,7 +31,7 @@ Each view can contain as many tiles as needed and the user can scroll horizontal
 
 ## Tiles Definition ##
 
-The definition of a tile will be shortly described in this section, as a more detailed explanation on how to create a tile can be found in [this](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Create%20a%20simple%20tile%20for%20set-top%20box) tutorial.
+The definition of a tile will be shortly described in this section, as a more detailed explanation on how to create a tile can be found in [this](https://github.com/24i/fokuson-developer-portal/wiki/Create%20a%20simple%20tile%20for%20set-top%20box) tutorial.
 
 In order to create a tile in a widget you need to define it in the `descriptor.xml` file  of the widget. 
 This is done by adding the following code for example to the file.

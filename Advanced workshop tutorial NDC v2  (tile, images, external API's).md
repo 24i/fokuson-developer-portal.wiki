@@ -3,15 +3,15 @@
 This tutorial is based on the advanced track workshop held in Nordija's developers conference in October 2019. In the workshop we discussed some topics regarding the WhatsOn tiles such as how to create a new tile, how to add images in different ways and how to use an external library in our tile. 
 Here you can read about this topics which will help you develop your own tiles.
 
-The code created for the workshop can be found [here](https://bitbucket.org/nordija/nordija-development-resources/branch/ndp-30-9-advanced).
+The code created for the workshop can be found [here](https://github.com/24i/nordija-development-resources/branch/ndp-30-9-advanced).
 
-If you don't know what a whatsOn tile is, [this](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/WhatsOn) article might be helpful to you.
+If you don't know what a whatsOn tile is, [this](https://github.com/24i/fokuson-developer-portal/wiki/WhatsOn) article might be helpful to you.
 
 ## Create a new tile. ##
 
-The first step in this tutorial is to create a new tile in a new or in an existing widget. You can create a new tile from scratch or you can use the widget creator [script](https://bitbucket.org/nordija/fokuson-widget-creator/src/master/readme.md) to create a responsive widget with tile (choose react-tile). 
+The first step in this tutorial is to create a new tile in a new or in an existing widget. You can create a new tile from scratch or you can use the widget creator [script](https://github.com/24i/fokuson-widget-creator/src/master/readme.md) to create a responsive widget with tile (choose react-tile). 
 
-In [this](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Create%20a%20simple%20multi-screen%20tile) tutorial you can read all the necessary instructions that will help you create your tile if you haven't create one before. 
+In [this](https://github.com/24i/fokuson-developer-portal/wiki/Create%20a%20simple%20multi-screen%20tile) tutorial you can read all the necessary instructions that will help you create your tile if you haven't create one before. 
 
 If you have created a tile using the widget creator script it should look like in the picture below in this first step.
 
@@ -153,7 +153,7 @@ if (widget.responsiveHelper.screenSize.width > 300) {
 
 The next section of the workshop was to add weather information to our tile using an external API. First we added some configurations to our tile so that we can choose from the ITV administration console for which city we'll show the weather information. Adding configurations like that enables us to reuse the tiles and having for example the same tile multiple times in a view in order to show the weather in our favourite cities.
 
-We won't describe here how we can add configurations as in the sixth section on [this](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Create%20a%20simple%20tile%20for%20set-top%20box) tutorial you can read how you can do it.
+We won't describe here how we can add configurations as in the sixth section on [this](https://github.com/24i/fokuson-developer-portal/wiki/Create%20a%20simple%20tile%20for%20set-top%20box) tutorial you can read how you can do it.
 
 Remember that if you are adding a new configuration or an option in an existing tile then you need to build the widget that contains the tile and deploy it again.
 

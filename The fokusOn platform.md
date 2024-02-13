@@ -1,4 +1,4 @@
-[Back](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Useful%20stuff%20to%20read)
+[Back](https://github.com/24i/fokuson-developer-portal/wiki/Useful%20stuff%20to%20read)
 
 # The fokusOn platform #
 
@@ -58,7 +58,7 @@ It’s built as a separate service to ensure that gathering of statistics never 
 
 * **Admin** The management of everything that the customer should have access to as well as the subscriber- and content management functions of the platform is handled through this web interface.
 
-* **Provisioning/API** A comprehensive [API](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Documentation) is providing the information needed to build a custom front-end. Covers all aspect of an advanced TV/Video service: customer, products, recordings, profiles, VOD, EPG, channels, pre-roll, preferences and more.
+* **Provisioning/API** A comprehensive [API](https://github.com/24i/fokuson-developer-portal/wiki/Documentation) is providing the information needed to build a custom front-end. Covers all aspect of an advanced TV/Video service: customer, products, recordings, profiles, VOD, EPG, channels, pre-roll, preferences and more.
 
 * **XMPP messaging** fokusOn uses a standard chat service XMPP, for some communication between clients and between client and server. The highly scalable [Tigase](https://tigase.net/) server is installed to handle the routing of messages.
 

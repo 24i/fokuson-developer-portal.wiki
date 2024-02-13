@@ -1,4 +1,4 @@
-[Back](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Useful%20stuff%20to%20read)
+[Back](https://github.com/24i/fokuson-developer-portal/wiki/Useful%20stuff%20to%20read)
 
 Introduction
 ------------
@@ -7,14 +7,14 @@ This simple tutorial will guide you through the steps on how you can build and d
 
 Build the widgets
 -----------------
-Once you created a widget using using widget [creator](https://bitbucket.org/nordija/fokuson-widget-creator/src/master/readme.md) (`npm run create`) or in any other way, it needs to be build.
+Once you created a widget using using widget [creator](https://github.com/24i/fokuson-widget-creator/src/master/readme.md) (`npm run create`) or in any other way, it needs to be build.
 You can build all your widgets by running `./gradlew grunt -Pcmd="build-webpack --profile=<profile> --onlyBuildAssemblyWidget=false"` in your terminal in widgets directory, replacing <profile> by your wanted profile e.g. "revo2". Remember that you need to build and restart your widget development server - WDK - by running `npm start` every time you are creating a new widget.  
 
 
 How to deploy all widgets
 ----------------------
 
-1) First you need to have you widget development server - WDK - and your proxy of the client-portal up and running. Instructions on how to do that you can find [here](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Widget%20development).
+1) First you need to have you widget development server - WDK - and your proxy of the client-portal up and running. Instructions on how to do that you can find [here](https://github.com/24i/fokuson-developer-portal/wiki/Widget%20development).
 
 
 2) Go and login to ITV Administration Console. On the left menu click on `Widgets` and then on `Widgets` again. Search for `%` in the id field to see all your widgets. Click the `show all` button to reveal them all and then check them all. Click on the `DeleteSelected` button to delete all the widgets.
