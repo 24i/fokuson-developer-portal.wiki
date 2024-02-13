@@ -9,7 +9,7 @@ If you don't know what a whatsOn tile is, [this](https://github.com/24i/fokuson-
 
 ## Create a new tile. ##
 
-The first step in this tutorial is to create a new tile in a new or in an existing widget. You can create a new tile from scratch or you can use the widget creator [script](https://github.com/24i/fokuson-widget-creator/src/master/readme.md) to create a responsive widget with tile (choose react-tile). 
+The first step in this tutorial is to create a new tile in a new or in an existing widget. You can create a new tile from scratch or you can use the widget creator [script](https://github.com/24i/fokuson-widget-creator/blob/main/readme.md) to create a responsive widget with tile (choose react-tile). 
 
 In [this](https://github.com/24i/fokuson-developer-portal/wiki/Create%20a%20simple%20multi-screen%20tile) tutorial you can read all the necessary instructions that will help you create your tile if you haven't create one before. 
 

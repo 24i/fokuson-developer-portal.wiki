@@ -22,7 +22,7 @@ You can raise [issues](https://github.com/24i/fokuson-developer-portal/issues), 
 
 * [API Documentation](https://github.com/24i/fokuson-developer-portal/wiki/Documentation)
 
-* [Demo widget - Repo](https://github.com/24i/nordija-development-resources/src/master/)
+* [Demo widget - Repo](https://github.com/24i/nordija-development-resources/blob/main/)
 
 * [Tools](https://github.com/24i/fokuson-developer-portal/wiki/Tools)
 

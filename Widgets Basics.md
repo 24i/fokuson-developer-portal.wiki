@@ -49,7 +49,7 @@ DemoWidget/
       720p/
         DemoWidget.css
 ```
-In the highlighted area above we can see the file structure of a non-responsive widget. All widgets contain a ` descriptor.xml` file which contains all the widget's necessary metadata for its deployment. If you create a widget using the widget creator [script](https://github.com/24i/fokuson-widget-creator/src/master/), this file - and all the other files - are automatically created and you probably won't need to change it. It is important to mention that the name in the descriptor must match the name of the main `.js` file.
+In the highlighted area above we can see the file structure of a non-responsive widget. All widgets contain a ` descriptor.xml` file which contains all the widget's necessary metadata for its deployment. If you create a widget using the widget creator [script](https://github.com/24i/fokuson-widget-creator/blob/main/), this file - and all the other files - are automatically created and you probably won't need to change it. It is important to mention that the name in the descriptor must match the name of the main `.js` file.
 
  `   <name>TestWidget</name> ==> TestWidget.js`
 

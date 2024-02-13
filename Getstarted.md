@@ -98,6 +98,6 @@ The tutorials can be found [here](https://github.com/24i/fokuson-developer-porta
 
 With the NDP you get access to a repository with a set of demo widget.
 
-The repository can be found [here](https://github.com/24i/nordija-development-resources/src/master/)
+The repository can be found [here](https://github.com/24i/nordija-development-resources/blob/main/)
 
 [Back to Top](#markdown-header-getting-started)

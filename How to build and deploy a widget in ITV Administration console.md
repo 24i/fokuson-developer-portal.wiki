@@ -7,7 +7,7 @@ This simple tutorial will guide you through the steps on how you can build and d
 
 Build the widgets
 -----------------
-Once you created a widget using using widget [creator](https://github.com/24i/fokuson-widget-creator/src/master/readme.md) (`npm run create`) or in any other way, it needs to be build.
+Once you created a widget using using widget [creator](https://github.com/24i/fokuson-widget-creator/blob/main/readme.md) (`npm run create`) or in any other way, it needs to be build.
 You can build all your widgets by running `./gradlew grunt -Pcmd="build-webpack --profile=<profile> --onlyBuildAssemblyWidget=false"` in your terminal in widgets directory, replacing <profile> by your wanted profile e.g. "revo2". Remember that you need to build and restart your widget development server - WDK - by running `npm start` every time you are creating a new widget.  
 
 

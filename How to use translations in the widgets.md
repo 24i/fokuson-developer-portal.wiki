@@ -6,7 +6,7 @@ Here you can read briefly how you can add text that is translated to the chosen 
 
 ## Language file ##
 
-Normally a widget contains a `language.json` file inside its resources folder. This file need to contain all the languages that the widget has to support. If you have created a widget through the widget creator [script](https://github.com/24i/fokuson-widget-creator/src/master/readme.md) the `language.json` file is automatically created for you.
+Normally a widget contains a `language.json` file inside its resources folder. This file need to contain all the languages that the widget has to support. If you have created a widget through the widget creator [script](https://github.com/24i/fokuson-widget-creator/blob/main/readme.md) the `language.json` file is automatically created for you.
 
 The structure of the `language.json` file is the following. 
 
@@ -54,7 +54,7 @@ When you have chosen the languages you want to support, then the chosen can be v
 
 In order to add translatable text in your code for set-top boxes you need to call the `this.getProperty` method where `this` is a reference for the widget. The following steps will demonstrate how to use the `language.json` and the `this.getProperty` function in a widget. The widget will show the phrase "Hello world" in English and in Danish
 
-1) Create a widget using the widget creator [script](https://github.com/24i/fokuson-widget-creator/src/master/readme.md) and choose the `revo` package. Build and [deploy](https://github.com/24i/fokuson-developer-portal/wiki/How%20to%20build%20and%20deploy%20a%20widget%20in%20ITV%20Administration%20console) your widget.  Or you can modify an existing widget.
+1) Create a widget using the widget creator [script](https://github.com/24i/fokuson-widget-creator/blob/main/readme.md) and choose the `revo` package. Build and [deploy](https://github.com/24i/fokuson-developer-portal/wiki/How%20to%20build%20and%20deploy%20a%20widget%20in%20ITV%20Administration%20console) your widget.  Or you can modify an existing widget.
 
 2) Edit the language file. We are adding to the `language.json` file the following code which contains just one simple phrase in english and danish with key named "greeting". 
 
@@ -135,7 +135,7 @@ The `render` function loads the html from the skinPath the first time that is ca
 
 For creating a translatable text for multiscreen we need to perform the following steps similarly to the previous section.
 
-1) As before we need to create a widget using the widget creator [script](https://github.com/24i/fokuson-widget-creator/src/master/readme.md) and choose the `React` package. [Deploy](https://github.com/24i/fokuson-developer-portal/wiki/How%20to%20build%20and%20deploy%20a%20widget%20in%20ITV%20Administration%20console) your widget.  Or you can modify an existing widget for multiscreen.
+1) As before we need to create a widget using the widget creator [script](https://github.com/24i/fokuson-widget-creator/blob/main/readme.md) and choose the `React` package. [Deploy](https://github.com/24i/fokuson-developer-portal/wiki/How%20to%20build%20and%20deploy%20a%20widget%20in%20ITV%20Administration%20console) your widget.  Or you can modify an existing widget for multiscreen.
 
 2) Next we are adding the code in the language file which is the same as before plus a second key-value pair that makes the name on the menu button for the widget also translatable.
 

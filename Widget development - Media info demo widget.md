@@ -1,5 +1,5 @@
 [Back](https://github.com/24i/fokuson-developer-portal/wiki/Set-top%20boxes)
-[Find the code here](https://bitbucket.org/nordija/widget-intro-workshop-multiscreen/src/master/widgets/multi-screen/MediaInfoResponsiveDemoWidget/)
+[Find the code here](https://bitbucket.org/nordija/widget-intro-workshop-multiscreen/blob/main/widgets/multi-screen/MediaInfoResponsiveDemoWidget/)
 [download](https://github.com/24i/fokuson-developer-portal/downloads/nordija-fokuson-developer-portal-959550e18065.zip)
 
 Introduction
@@ -61,7 +61,7 @@ The easiest way to start developing a new widget, is by creating one through the
 
 2.  To start the widget creator script run: `npm run create`.
 
-3.  Follow the instructions and read [here](https://github.com/24i/fokuson-widget-creator/src/master/readme.md) for more details. 
+3.  Follow the instructions and read [here](https://github.com/24i/fokuson-widget-creator/blob/main/readme.md) for more details. 
 
 4.  For this example we will choose `Revo` because we will use some Revo components.
 

@@ -470,6 +470,6 @@ In the picture below we can see the same tile used with different configurations
 
 ![three.jpg](https://bitbucket.org/repo/zXXabno/images/2831029108-three.jpg)
 
-The widget with a tile that we created can be found in the widget creator [script](https://github.com/24i/fokuson-widget-creator/src/master/readme.md). The type you need to choose is `Tile`. Then of course it needs to be deployed. This code can be used as a template that you can use to build your own widget with tile.
+The widget with a tile that we created can be found in the widget creator [script](https://github.com/24i/fokuson-widget-creator/blob/main/readme.md). The type you need to choose is `Tile`. Then of course it needs to be deployed. This code can be used as a template that you can use to build your own widget with tile.
 
 [Back to Top](#markdown-header-introduction)

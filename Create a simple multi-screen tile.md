@@ -297,6 +297,6 @@ The file tile for multiscreen can be seen below.
 
 This is a stateless tile and remains unchanged. You can start by this simple static template and you can build it up by adding extra functionality or styling.
 
-The responsive widget with a tile that we created can be found in the widget creator [script](https://github.com/24i/fokuson-widget-creator/src/master/readme.md). The type you need to choose is `React-tile`. Then of course it needs to be deployed. This code can be used as a template that you can use to build your own responsive widget with tile.
+The responsive widget with a tile that we created can be found in the widget creator [script](https://github.com/24i/fokuson-widget-creator/blob/main/readme.md). The type you need to choose is `React-tile`. Then of course it needs to be deployed. This code can be used as a template that you can use to build your own responsive widget with tile.
 
 [Back to Top](#markdown-header-introduction)
