@@ -1,0 +1,1 @@
+[Go Back](https://bitbucket.org/nordija/fokuson-developer-portal/wiki/Home)
