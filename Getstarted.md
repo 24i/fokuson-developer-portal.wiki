@@ -29,7 +29,8 @@ NDP also contains a process for you submitting changes back to Nordija to be inc
 
 As a member of the NDP you get your widgets delivered both on FTP and in the Customer Repository. 
    
-[![this](https://bitbucket.org/repo/zXXabno/images/2739757846-NordijaYouGraphic-1280.png)](https://bitbucket.org/repo/zXXabno/images/3595598177-Nordija%20+%20You.jpg)
+<!-- [![this](https://bitbucket.org/repo/zXXabno/images/2739757846-NordijaYouGraphic-1280.png)](https://bitbucket.org/repo/zXXabno/images/3595598177-Nordija%20+%20You.jpg) -->
+![This](./images/2739757846-NordijaYouGraphic-1280.png)
 
 ## How to get your code back to Nordija ##
 
