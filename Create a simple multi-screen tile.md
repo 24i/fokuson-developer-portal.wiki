@@ -47,7 +47,7 @@ DemoTileResponsiveWidget/
 Inside the `resources` folder we need to add a new folder which we will name `tile-templates` and it will contain all the template images that are used from the tiles in our widget. A template image is just an image that shows the layout of the tile. In our case where we only have one tile and one template we will add to the folder the `DemoTileTemplate.png` image which looks like it shown below.
 This template image will be shown in the ITV administration console once the tile is created.
 
-![tile template.png](https://bitbucket.org/repo/zXXabno/images/3215822012-tile%20template.png)
+![tile template.png](./images/3215822012-tile-template.png)
 
 Moreover, we need to create two more files for our tile. The first file is called `DemoTileResponsive.js` and should be put in the src folder, while the second one is called `DemoTileResponsiveTemplate.jsx` and should be located inside the components folder.
 
@@ -293,7 +293,7 @@ module.exports = (React, ReactComponents, widget) => {
 
 The file tile for multiscreen can be seen below. 
 
-![resp_tile.png](https://bitbucket.org/repo/zXXabno/images/888933083-resp_tile.png)
+![resp_tile.png](./images/888933083-resp_tile.png)
 
 This is a stateless tile and remains unchanged. You can start by this simple static template and you can build it up by adding extra functionality or styling.
 

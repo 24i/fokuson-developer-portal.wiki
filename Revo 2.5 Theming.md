@@ -60,11 +60,11 @@ Here are examples of what changes to the _CommonRevoWidget-theme.scss dose to th
 
 | _CommonRevoWidget-theme.scss  | Example1     | Example2     |
 | :------------- | :----------: | -----------: |
-|  colors.primary-color1 | ![More Stuff](https://bitbucket.org/repo/zXXabno/images/2670528737-Screen%20Shot%202021-06-02%20at%2008.51.19.png)   | ![Screen Shot 2021-06-02 at 08.50.49.png](https://bitbucket.org/repo/zXXabno/images/567548009-Screen%20Shot%202021-06-02%20at%2008.50.49.png)    |
-| background.solid.color   | ![Screen Shot 2021-06-02 at 08.54.39.png](https://bitbucket.org/repo/zXXabno/images/3344333127-Screen%20Shot%202021-06-02%20at%2008.54.39.png) | ![Screen Shot 2021-06-02 at 08.54.07.png](https://bitbucket.org/repo/zXXabno/images/166453961-Screen%20Shot%202021-06-02%20at%2008.54.07.png) |
-| rounding.element-corner-radius   | ![Screen Shot 2021-06-02 at 09.18.04.png](https://bitbucket.org/repo/zXXabno/images/3790429281-Screen%20Shot%202021-06-02%20at%2009.18.04.png) | ![Screen Shot 2021-06-02 at 09.20.00.png](https://bitbucket.org/repo/zXXabno/images/522127909-Screen%20Shot%202021-06-02%20at%2009.20.00.png) |
-| logos.small.top/left/width/height  | ![Screen Shot 2021-06-02 at 09.23.00.png](https://bitbucket.org/repo/zXXabno/images/1059480592-Screen%20Shot%202021-06-02%20at%2009.23.00.png) | ![Screen Shot 2021-06-02 at 09.24.08.png](https://bitbucket.org/repo/zXXabno/images/66438399-Screen%20Shot%202021-06-02%20at%2009.24.08.png) |
-| content-highlight.border-width/border-color   | ![Screen Shot 2021-06-02 at 09.25.20.png](https://bitbucket.org/repo/zXXabno/images/1187789565-Screen%20Shot%202021-06-02%20at%2009.25.20.png) | ![Screen Shot 2021-06-02 at 09.26.20.png](https://bitbucket.org/repo/zXXabno/images/548002576-Screen%20Shot%202021-06-02%20at%2009.26.20.png) |
+|  colors.primary-color1 | ![More Stuff](./images/2670528737-Screen-Shot-2021-06-02-at-08.51.19.png)   | ![Screen Shot 2021-06-02 at 08.50.49.png](./images/567548009-Screen-Shot-2021-06-02-at-08.50.49.png)    |
+| background.solid.color   | ![Screen Shot 2021-06-02 at 08.54.39.png](./images/3344333127-Screen-Shot-2021-06-02-at-08.54.39.png) | ![Screen Shot 2021-06-02 at 08.54.07.png](./images/166453961-Screen-Shot-2021-06-02-at-08.54.07.png) |
+| rounding.element-corner-radius   | ![Screen Shot 2021-06-02 at 09.18.04.png](./images/3790429281-Screen-Shot-2021-06-02-at-09.18.04.png) | ![Screen Shot 2021-06-02 at 09.20.00.png](./images/522127909-Screen-Shot-2021-06-02-at-09.20.00.png) |
+| logos.small.top/left/width/height  | ![Screen Shot 2021-06-02 at 09.23.00.png](./images/1059480592-Screen-Shot-2021-06-02-at-09.23.00.png) | ![Screen Shot 2021-06-02 at 09.24.08.png](./images/66438399-Screen-Shot-2021-06-02-at-09.24.08.png) |
+| content-highlight.border-width/border-color   | ![Screen Shot 2021-06-02 at 09.25.20.png](./images/1187789565-Screen-Shot-2021-06-02-at-09.25.20.png) | ![Screen Shot 2021-06-02 at 09.26.20.png](./images/548002576-Screen-Shot-2021-06-02-at-09.26.20.png) |
 
 
 
@@ -310,13 +310,13 @@ itvAdmin->On-Demand Service->Movies->(selected movie)->Agerating
 Here is an example of what changes on the VodWidget asset page
 
 
-![Screen Shot 2021-06-15 at 10.13.28.png](https://bitbucket.org/repo/zXXabno/images/1946230933-Screen%20Shot%202021-06-15%20at%2010.13.28.png)
-![Screen Shot 2021-06-15 at 10.10.11.png](https://bitbucket.org/repo/zXXabno/images/3262665562-Screen%20Shot%202021-06-15%20at%2010.10.11.png)
+![Screen Shot 2021-06-15 at 10.13.28.png](./images/1946230933-Screen-Shot-2021-06-15-at-10.13.28.png)
+![Screen Shot 2021-06-15 at 10.10.11.png](./images/3262665562-Screen-Shot-2021-06-15-at-10.10.11.png)
 
 
 And here is the image used to make the change 
 
-![age_15.png](https://bitbucket.org/repo/zXXabno/images/1069501659-age_15.png)
+![age_15.png](./images/1069501659-age_15.png)
 
 
 Example of the Theme folder structure.  
@@ -383,21 +383,21 @@ You can find this page in itvAdmin itvAdmin->On-Demand Service->Setup->Content O
 
 The branding is applied to the movie covers like this. 
 
-![Screen Shot 2021-06-15 at 10.00.19.png](https://bitbucket.org/repo/zXXabno/images/2638812153-Screen%20Shot%202021-06-15%20at%2010.00.19.png)
+![Screen Shot 2021-06-15 at 10.00.19.png](./images/2638812153-Screen-Shot-2021-06-15-at-10.00.19.png)
 
 
 And the branding images (selector-SF_ANYTIME.png) used looks like this. 
 
-![selector-SF_ANYTIME.png](https://bitbucket.org/repo/zXXabno/images/1482727578-selector-SF_ANYTIME.png)
+![selector-SF_ANYTIME.png](./images/1482727578-selector-SF_ANYTIME.png)
 
 
 And on the Movie info page, the branding looks like this.
 
-![Screen Shot 2021-07-08 at 12.26.55.png](https://bitbucket.org/repo/zXXabno/images/2603318862-Screen%20Shot%202021-07-08%20at%2012.26.55.png)
+![Screen Shot 2021-07-08 at 12.26.55.png](./images/2603318862-Screen-Shot-2021-07-08-at2012.26.55.png)
 
 And the branding images (vendor_SF_logo.png) used looks like this. 
 
-![vendor_SF_logo.png](https://bitbucket.org/repo/zXXabno/images/4370047-vendor_SF_logo.png)
+![vendor_SF_logo.png](./images/4370047-vendor_SF_logo.png)
 
 The reserved area for this logo is 100x100px 
 
@@ -466,11 +466,11 @@ Here are examples of what changes to the _ReactComponentsWidget-theme.scss dose 
 
 | _ReactComponentsWidget-theme.scss           | Example1     | Example2     |
 |:--------------------------------------------| :----------: | -----------: |
-| colors.primary-color1                       | ![More Stuff](https://bitbucket.org/repo/zXXabno/images/2670528737-Screen%20Shot%202021-06-02%20at%2008.51.19.png)   | ![Screen Shot 2021-06-02 at 08.50.49.png](https://bitbucket.org/repo/zXXabno/images/567548009-Screen%20Shot%202021-06-02%20at%2008.50.49.png)    |
-| background.solid.color                      | ![Screen Shot 2021-06-02 at 08.54.39.png](https://bitbucket.org/repo/zXXabno/images/3344333127-Screen%20Shot%202021-06-02%20at%2008.54.39.png) | ![Screen Shot 2021-06-02 at 08.54.07.png](https://bitbucket.org/repo/zXXabno/images/166453961-Screen%20Shot%202021-06-02%20at%2008.54.07.png) |
-| rounding.element-corner-radius              | ![Screen Shot 2021-06-02 at 09.18.04.png](https://bitbucket.org/repo/zXXabno/images/3790429281-Screen%20Shot%202021-06-02%20at%2009.18.04.png) | ![Screen Shot 2021-06-02 at 09.20.00.png](https://bitbucket.org/repo/zXXabno/images/522127909-Screen%20Shot%202021-06-02%20at%2009.20.00.png) |
-| logos.small.top/left/width/height           | ![Screen Shot 2021-06-02 at 09.23.00.png](https://bitbucket.org/repo/zXXabno/images/1059480592-Screen%20Shot%202021-06-02%20at%2009.23.00.png) | ![Screen Shot 2021-06-02 at 09.24.08.png](https://bitbucket.org/repo/zXXabno/images/66438399-Screen%20Shot%202021-06-02%20at%2009.24.08.png) |
-| content-highlight.border-width/border-color | ![Screen Shot 2021-06-02 at 09.25.20.png](https://bitbucket.org/repo/zXXabno/images/1187789565-Screen%20Shot%202021-06-02%20at%2009.25.20.png) | ![Screen Shot 2021-06-02 at 09.26.20.png](https://bitbucket.org/repo/zXXabno/images/548002576-Screen%20Shot%202021-06-02%20at%2009.26.20.png) |
+| colors.primary-color1                       | ![More Stuff](./images/2670528737-Screen-Shot-2021-06-02-at-08.51.19.png)   | ![Screen Shot 2021-06-02 at 08.50.49.png](./images/567548009-Screen-Shot-2021-06-02-at-08.50.49.png)    |
+| background.solid.color                      | ![Screen Shot 2021-06-02 at 08.54.39.png](./images/3344333127-Screen-Shot-2021-06-02-at-08.54.39.png) | ![Screen Shot 2021-06-02 at 08.54.07.png](./images/166453961-Screen-Shot-2021-06-02-at-08.54.07.png) |
+| rounding.element-corner-radius              | ![Screen Shot 2021-06-02 at 09.18.04.png](./images/3790429281-Screen-Shot-2021-06-02-at-09.18.04.png) | ![Screen Shot 2021-06-02 at 09.20.00.png](./images/522127909-Screen-Shot-2021-06-02-at-09.20.00.png) |
+| logos.small.top/left/width/height           | ![Screen Shot 2021-06-02 at 09.23.00.png](./images/1059480592-Screen-Shot-2021-06-02-at-09.23.00.png) | ![Screen Shot 2021-06-02 at 09.24.08.png](./images/66438399-Screen-Shot-2021-06-02-at-09.24.08.png) |
+| content-highlight.border-width/border-color | ![Screen Shot 2021-06-02 at 09.25.20.png](./images/1187789565-Screen-Shot-2021-06-02-at-09.25.20.png) | ![Screen Shot 2021-06-02 at 09.26.20.png](./images/548002576-Screen-Shot-2021-06-02-at-09.26.20.png) |
 
 
 

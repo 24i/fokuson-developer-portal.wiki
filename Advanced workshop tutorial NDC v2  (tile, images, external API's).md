@@ -15,7 +15,7 @@ In [this](https://github.com/24i/fokuson-developer-portal/wiki/Create%20a%20simp
 
 If you have created a tile using the widget creator script it should look like in the picture below in this first step.
 
-![resp_tile.png](https://bitbucket.org/repo/zXXabno/images/888933083-resp_tile.png)
+![resp_tile.png](./images/888933083-resp_tile.png)
 
 ## Adding Images ##
 
@@ -112,7 +112,7 @@ If you choose the outside option then the scaler will calculate the the closest 
   
 With choosing the inside option the scaler will resize and fit the whole image in the container of your choice.
 
-![image-scaler.png](https://bitbucket.org/repo/zXXabno/images/1051470042-image-scaler.png)
+![image-scaler.png](./images/1051470042-image-scaler.png)
 
 When scaling an image on load you can specify either both or the dimensions you want or one of them.
 It makes sense to specify only one dimension if you think that it is more important for your design.
@@ -303,7 +303,7 @@ module.exports = (React, ReactComponents, widget, openweatherGetAllWeather) => {
 In the line `this.props.tile.selectedConfigurations.location`, we are getting the city id from the configurations and we are using it in the `openweatherGetAllWeather` module to get the weather for the city.
 The data returned from the api looks like in the picture below.
 
-![dataweather.png](https://bitbucket.org/repo/zXXabno/images/2953730374-dataweather.png)
+![dataweather.png](./images/2953730374-dataweather.png)
 
 **Display the data**
 
@@ -378,6 +378,6 @@ Finally, in the `render` function we are giving to the `div` that contains the i
 
 To conclude, if we make those changes, add some styling and then add three tiles in our view each of those is configured to show a different city then the whatsOn view should looks as shown in the picture below.
 
-![final.png](https://bitbucket.org/repo/zXXabno/images/1334724713-final.png)
+![final.png](./images/1334724713-final.png)
 
 This demonstrates clearly how tiles in combination with their configurations can be reusable.

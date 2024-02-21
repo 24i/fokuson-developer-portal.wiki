@@ -1,4 +1,4 @@
-![Developer Portal Header with bookmark.jpg](https://bitbucket.org/repo/zXXabno/images/2885166498-Developer%20Portal%20Header%20with%20bookmark.jpg)
+![Developer Portal Header with bookmark.jpg](./images/2885166498-Developer-Portal-Header-with-bookmark.jpg)
 
 
 

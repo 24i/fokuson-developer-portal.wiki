@@ -384,7 +384,7 @@ The second file we will modify to create this basic widget layout is the `MediaI
 
 After these steps, if we reload the widget it looks very simple and static, as was expected, and without providing any interactivity.
 
-![Webp.net-resizeimage.png](https://bitbucket.org/repo/zXXabno/images/1442830801-Webp.net-resizeimage.png)
+![Webp.net-resizeimage.png](./images/1442830801-Webp.net-resizeimage.png)
 
 ------------------------------------------------------------------------
 
@@ -647,7 +647,7 @@ After:
 
 By the end of this step the widget looks like in the picture below.
 
-![Webp.png](https://bitbucket.org/repo/zXXabno/images/2467388612-Webp.png)
+![Webp.png](./images/2467388612-Webp.png)
 
 ------------------------------------------------------------------------
 

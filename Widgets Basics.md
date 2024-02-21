@@ -9,7 +9,7 @@ The frontend of [fokusOn](https://github.com/24i/fokuson-developer-portal/wiki/T
 A widget is a small independent component which in concert with others make up the frontend application. 
 For example we can see in the picture below that this specific UI is composed of four widgets which provide access to menus, live tv etc.
 
-![exampleui.png](https://bitbucket.org/repo/zXXabno/images/3102714033-exampleui.png)
+![exampleui.png](./images/3102714033-exampleui.png)
 
 Every user interface component across all devices can be managed and users can receive differentiated user interfaces based on configuration on the backend. Skinning of UI and using responsive design of the HTML5 and CSS stylesheets helps achieve the same look and feel across different devices. 
 
@@ -21,7 +21,7 @@ The fokusOn Widget Engine is an operating system for components running on top o
 
 The engine consists of a core part which offers low level operating system features, and then it loads an environment which contains the drivers needed to operate the device. The last step is loading the widget components that has been configured for this customer and device. A representation of the widget engine can be seen in the picture below. 
 
-![engine.png](https://bitbucket.org/repo/zXXabno/images/2951466501-engine.png)
+![engine.png](./images/2951466501-engine.png)
 
 The widget components are “deployed” to groups of customers and the combination of components will create their user interface. The concept of differentiated user interfaces is widely used in the following ways.
 
@@ -32,7 +32,7 @@ The widget components are “deployed” to groups of customers and the combinat
 
 In the picture below you can see an example of different user interfaces in different customer groups.
 
-![customergroups.png](https://bitbucket.org/repo/zXXabno/images/2050779296-customergroups.png)
+![customergroups.png](./images/2050779296-customergroups.png)
 
 ## The Anatomy of a widget ##
 
@@ -55,7 +55,7 @@ In the highlighted area above we can see the file structure of a non-responsive 
 
 An example of a `descriptor.xml` file can be see below. As you can see here is defined the css class of the widget among other things.
 
-![descriptor.png](https://bitbucket.org/repo/zXXabno/images/3275598255-descriptor.png)
+![descriptor.png](./images/3275598255-descriptor.png)
 
 A widget will contain a `skins` folder since a widget can contain more than one skin. A skin is like a theme, it retains exactly the same functionality but the styling differs. Each skin folder contains all the files necessary for the skin such as css, images, fonts and an `options.json` file, which can contain any different options you need to specify for the skin such as a background colour, the number of the rows in a table, the order of some button etc. 
 In order to avoid css rules to affect other widgets due the by default global nature of css, it is important to scope them by using before every rule the class of the widget which is defined in the `descriptor.xml` file, as seen in the example below. 
@@ -140,7 +140,7 @@ this.unregisterKeyEventHandler(KeyEvent.KEY_MEDIA_PLAY_PAUSE);
 
 All the fokusOn key events can be found on KeyEvent enum. You can see them in the picture below.
 
-![keyEvents.png](https://bitbucket.org/repo/zXXabno/images/1260568623-keyEvents.png)
+![keyEvents.png](./images/1260568623-keyEvents.png)
 
 ## The widget development kit ##
 

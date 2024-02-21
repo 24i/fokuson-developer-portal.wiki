@@ -32,7 +32,8 @@ Dedicated server with Internet access and docker engine installed
 ## Configure SSH connection to BitBucket ##
 Repeat the following steps for **both** server **and** agent container:
 
-![Screen Shot 2020-07-09 at 11.30.14.png](https://bitbucket.org/repo/zXXabno/images/4093666690-Screen%20Shot%202020-07-09%20at%2011.30.14.png)
+![Screen Shot 2020-07-09 at 11.30.14.png](./images/4093666690-Screen-Shot-2020-07-09-at-11.30.14.png)
+
 
 ### Login to container ###
 
@@ -138,7 +139,7 @@ Permission denied (publickey)
 ```
 , check the [Troubleshoot SSH issues](Troubleshoot SSH issues) page for help.
 
-![add_ssh_key.png](https://bitbucket.org/repo/zXXabno/images/3811135311-add_ssh_key.png)
+![add_ssh_key.png](./images/3811135311-add_ssh_key.png)
 
 After you've got a SSH key set up, use the SSH URL the next time you [clone a repository](https://confluence.atlassian.com/bitbucket/clone-a-repository-223217891.html). If you already have a repository that you cloned over HTTPS, [change the remote URL for your repository](https://confluence.atlassian.com/bitbucket/change-the-remote-url-to-your-repository-794212774.html) to use its SSH URL.
 
@@ -231,21 +232,21 @@ root@7da19e4a4cdd:/# npm --version
 ### Enable agent and add environment ###
 
 1. Enable the agent (Agents > Static > Enable)
-![b375c5f6-1d84-4a7e-9b6d-5a96ae6cdcbf.png](https://bitbucket.org/repo/zXXabno/images/725606301-b375c5f6-1d84-4a7e-9b6d-5a96ae6cdcbf.png)
+![b375c5f6-1d84-4a7e-9b6d-5a96ae6cdcbf.png](./images/725606301-b375c5f6-1d84-4a7e-9b6d-5a96ae6cdcbf.png)
 
 2. Add Environment “build_widgets”
-![7a83a9b2-9e72-4b8e-8d6e-0fca9b6ff5f1.png](https://bitbucket.org/repo/zXXabno/images/1253704778-7a83a9b2-9e72-4b8e-8d6e-0fca9b6ff5f1.png)
-![a0720794-63e5-4ba4-b870-eb50052b9437.png](https://bitbucket.org/repo/zXXabno/images/3016616156-a0720794-63e5-4ba4-b870-eb50052b9437.png)
+![7a83a9b2-9e72-4b8e-8d6e-0fca9b6ff5f1.png](./images/1253704778-7a83a9b2-9e72-4b8e-8d6e-0fca9b6ff5f1.png)
+![a0720794-63e5-4ba4-b870-eb50052b9437.png](./images/3016616156-a0720794-63e5-4ba4-b870-eb50052b9437.png)
 
 3. Add the agent to the environment
-![3a14d8cf-952d-4ba8-bdf7-a9a8370b675e.png](https://bitbucket.org/repo/zXXabno/images/2842393780-3a14d8cf-952d-4ba8-bdf7-a9a8370b675e.png)
+![3a14d8cf-952d-4ba8-bdf7-a9a8370b675e.png](./images/2842393780-3a14d8cf-952d-4ba8-bdf7-a9a8370b675e.png)
  
 
 ### Add a pipeline ###
 
 Edit the Config XML
 
-![2d8c67f9-5711-4e5e-b016-cbfaf08cfb74.png](https://bitbucket.org/repo/zXXabno/images/3726862678-2d8c67f9-5711-4e5e-b016-cbfaf08cfb74.png)
+![2d8c67f9-5711-4e5e-b016-cbfaf08cfb74.png](./images/3726862678-2d8c67f9-5711-4e5e-b016-cbfaf08cfb74.png)
 Insert snippet between </server> and <environments> tags. Replace “acme” with your name.
 
 The Git URL (git@bitbucket.org:nordija/widgets-acme.git) needs to be correct.
@@ -290,16 +291,16 @@ GOCD Config XML snippet
 
 ### Map pipeline to environment ###
 
-![2d428f51-b7dd-4646-a4ef-870e104f2dca.png](https://bitbucket.org/repo/zXXabno/images/2486657729-2d428f51-b7dd-4646-a4ef-870e104f2dca.png)
+![2d428f51-b7dd-4646-a4ef-870e104f2dca.png](./images/2486657729-2d428f51-b7dd-4646-a4ef-870e104f2dca.png)
  
 
 ### Run pipeline ###
 
-![999cd7b8-bad8-4a38-afbe-c8e2c415d9dc.png](https://bitbucket.org/repo/zXXabno/images/4067507206-999cd7b8-bad8-4a38-afbe-c8e2c415d9dc.png)
+![999cd7b8-bad8-4a38-afbe-c8e2c415d9dc.png](./images/4067507206-999cd7b8-bad8-4a38-afbe-c8e2c415d9dc.png)
 ### Download artifacts ###
 
 
- ![a6830579-de2a-4099-bc64-960bcb53206d.png](https://bitbucket.org/repo/zXXabno/images/3987010428-a6830579-de2a-4099-bc64-960bcb53206d.png)
+ ![a6830579-de2a-4099-bc64-960bcb53206d.png](./images/3987010428-a6830579-de2a-4099-bc64-960bcb53206d.png)
 
 
 ## Related articles ##

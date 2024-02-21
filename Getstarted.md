@@ -15,7 +15,7 @@ The main purpose of the this page is to give an introduction to the 3 pillars.
 
 The standard way of receiving widgets from Nordija, is through prebuilt packages delivered on FTP, ready to be deployed on the fokusOn platform.
  
-With NDP you get access to a customer specific bitbucket repository with the **source code** behind those widgets. This repository is referred to as the Customer Repository or CR for short. 
+With NDP you get access to a customer specific GitHub repository with the **source code** behind those widgets. This repository is referred to as the Customer Repository or CR for short. 
  
 In the diagram below, the bottom half is the standard way of receiving widgets. You get all your widgets in a zip file on our FTP server. 
 
@@ -28,8 +28,7 @@ If Nordija updates a widget that you have modified, then you need to "follow mas
 NDP also contains a process for you submitting changes back to Nordija to be included in future versions of the widget. 
 
 As a member of the NDP you get your widgets delivered both on FTP and in the Customer Repository. 
-   
-<!-- [![this](https://bitbucket.org/repo/zXXabno/images/2739757846-NordijaYouGraphic-1280.png)](https://bitbucket.org/repo/zXXabno/images/3595598177-Nordija%20+%20You.jpg) -->
+
 ![This](./images/2739757846-NordijaYouGraphic-1280.png)
 
 ## How to get your code back to Nordija ##
@@ -42,7 +41,7 @@ The middle and lower part of the diagram is equal to the one on the Getting Star
 
 To top shows the flow of a Pull Request from the Customer forked repository and back to the Customer repository. From the Customer repository Nordija will make a Pull Request and merge the changed code into the Nordija Widgets repository. From then on the future builds of the Nordija Widgets repository will contain the code changes both in the zip on the FTP and in the Customer repository. 
 
-[![Shared Source PR 1280.png](https://bitbucket.org/repo/zXXabno/images/1510029872-Shared%20Source%20PR%201280.png)](https://bitbucket.org/repo/zXXabno/images/2433850763-Shared%20Source%20PR%20%281%29.png)
+[![Shared Source PR 1280.png](./images/1510029872-Shared-Source-PR-1280.png)](./images/2433850763-Shared-Source-PR-28129.png)
  
 Nordija has the right to decline any Pull Request made against a Customer repository.
 
@@ -69,7 +68,7 @@ On the right you find the fokusOn client-portal, the fokusOn backend. This can b
 
 In the center of the digram you find the WDK. The WDK consist of two parts. The first part is a web-server that serves widgets from your local machine. The second part is a proxy that handles splitting of the requests to the fokusOn backend or the local web-server, allowing you to "shadow" only the widgets you are modifying and serve the rest from the backend. 
  
-[![This](https://bitbucket.org/repo/zXXabno/images/3421833433-WDKGraphic-1280.png)](https://bitbucket.org/repo/zXXabno/images/395559487-WDK%20Graphic%201.png)
+![This](./images/395559487-WDK-Graphic-1.png)
 
 ## Documentation ##
 

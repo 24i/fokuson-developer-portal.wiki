@@ -19,7 +19,7 @@ How to deploy all widgets
 
 2) Go and login to ITV Administration Console. On the left menu click on `Widgets` and then on `Widgets` again. Search for `%` in the id field to see all your widgets. Click the `show all` button to reveal them all and then check them all. Click on the `DeleteSelected` button to delete all the widgets.
 
-![itvadmin.png](https://bitbucket.org/repo/zXXabno/images/1273398489-itvadmin.png)
+![itvadmin.png](./images/1273398489-itvadmin.png)
 
 3) Click on `Upload Widgets` button under `Widgets` in the left menu. Click the `Choose file` button. The `.zip` file that contains the widgets are located inside the `dist` or `target` folder in your `widgets` folder. Below you can se an example of the folder and the `.zip` file. Click on the `Next step` button and then `Save`.
 
@@ -60,7 +60,7 @@ fokusEnv.widgetManager.showWidgetByWidgetId('NameOfTheWidget')
 Moreover you can add your widget in the menu that appears in the portal. 
 On ITV administration console go to Widgets Content -\> Launcher Menu. Click on your active launcher menu and then edit in order to add the widget to the menu. Add a line of code with your responsive widget’s id as can be seen below. 
 
-![Webp.net-resizeimage.jpg](https://bitbucket.org/repo/zXXabno/images/34445799-Webp.net-resizeimage.jpg)
+![Webp.net-resizeimage.jpg](./images/34445799-Webp.net-resizeimage.jpg)
 
 For widgets created for Set-top boxes you can also choose a hotkey by the time you deploy it.
 

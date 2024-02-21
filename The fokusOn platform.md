@@ -36,7 +36,7 @@ On the backend side, integrations with major vendors in the industry required No
 The system consists of a number of components that individually handles a part of the total solution. These components are shown in the diagram below.
 Besides the client devices apps and user interfaces, the light blue areas are components delivered as part of Nordija's solution. Since Nordija's solution effectively is the same as a traditional web server, the components appear to be more on the backend.
 
-[![architectureSmall.jpg](https://bitbucket.org/repo/zXXabno/images/1692012324-architectureSmall.jpg)](https://bitbucket.org/repo/zXXabno/images/583617609-architectureBig.png)
+![architectureBig.png](./images/583617609-architectureBig.png)]
 
 In the following the components are briefly described.
 
@@ -74,7 +74,7 @@ AppleTV with its tvOS is a special case. Here the widgets are done using TVML, b
 
 The following is a description of how fokusOn operates in a sort of “A day in the life of fokusOn”. See the data flows on the picture below. The Head End delivers a number of live channels available as IPTV IGMP multicast and as ABR streams using a combination of encoders, transcoders and streaming servers and made available on the network.
 
-[![fokusonSmall.png](https://bitbucket.org/repo/zXXabno/images/70245573-fokusonSmall.png)](https://bitbucket.org/repo/zXXabno/images/3967312764-fokusOnBig.png)
+[![fokusonBig.png](./images/3967312764-fokusOnBig.png)]
 
 The Client Devices consisting of STB’s and/or TVE devices starts up by reaching out to fokusOn in order to first identify themselves and the to pull user interface and to learn what services this device should offer. Once the device has been identified, the customer account information is looked up and a combination of code to drive the device, widget user interface elements and what the user should have access to is delivered along with EPG and VOD meta data describing the content offered. Now and then the device will issue a heartbeat request to the backend, handing over usage information and getting information about any updates to the service, meta data, schedule recordings and widgets. The client device will be following this, silently in the background perform the update if needed.
 

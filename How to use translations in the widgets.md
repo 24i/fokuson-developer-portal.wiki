@@ -41,12 +41,12 @@ The file has the basic json format where the top level element is always the lan
 
 6) Then as can be seen in the picture below you can edit the Core setting. You can choose a default language which in our case is Danish and then which languages you want to support by clicking the checkboxes next to them. Moreover, you can click the arrows next to the checkboxes to change the order of the languages. This will change the order that the languages appear in the settings menu.
 
-![trans1.png](https://bitbucket.org/repo/zXXabno/images/3604987732-trans1.png)
+![trans1.png](./images/3604987732-trans1.png)
 
 When you have chosen the languages you want to support, then the chosen can be viewed by the enduser in the settings widgets.  For set-top boxes the widget is called "TvSettingsWidget2" and for multiscreen "SettingsResponsiveWidget". 
 
 
-![trans2.png](https://bitbucket.org/repo/zXXabno/images/2963501070-trans2.png)
+![trans2.png](./images/2963501070-trans2.png)
 
 ## How to enable translations in your code ##
 
@@ -154,7 +154,7 @@ For creating a translatable text for multiscreen we need to perform the followin
 ```
 The translatable widget for multiscreen is shown below. 
 
-![trans3.png](https://bitbucket.org/repo/zXXabno/images/559316031-trans3.png)
+![trans3.png](./images/559316031-trans3.png)
 
 3) Finally we need to change the `WidgetNameRoot.jsx` file which is inside the components folder. The code is added below.
 

@@ -4,7 +4,7 @@
 
 Here you find the tools that the WDK toolkit contains.
 
-The tools are included in the customer specific Bitbucket repository that is provide for you. 
+The tools are included in the customer specific GitHub repository that is provide for you. 
 
 But you are free to take a look at the different tools.
         

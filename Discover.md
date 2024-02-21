@@ -11,7 +11,7 @@ Discover works for both set-top boxes and responsive devices.
 
 Below you can see an example on how Discover can look like.
 
-![whatson-1.png](https://bitbucket.org/repo/zXXabno/images/1247866181-whatson-1.png)
+![whatson-1.png](./images/1247866181-whatson-1.png)
 
 ## Discover Architecture ##
 
@@ -27,7 +27,7 @@ Widget tiles are defined in a widget and are deployed when the widget is deploye
 
 Each view can contain as many tiles as needed and the user can scroll horizontally inside a view to view all of them. A picture of this architecture is shown below.
 
-![whatson-2.png](https://bitbucket.org/repo/zXXabno/images/1350271333-whatson-2.png)
+![whatson-2.png](./images/1350271333-whatson-2.png)
 
 ## Tiles Definition ##
 
@@ -76,23 +76,23 @@ Every time that a change in `Descriptor.xml` is made ie. adding configuration or
 
 You can configure your Discover on the ITV administration console. To do that you need to login and then click the Discover option on the menu at the left side. In the first step in which you don't have any views you should see something like this:
 
-![whatson-3.png](https://bitbucket.org/repo/zXXabno/images/13343045-whatson-3.png)
+![whatson-3.png](./images/13343045-whatson-3.png)
 
 Choose if you want to create a view for STB or multiscreen by choosing the respective tab.
 Click the `Create` in order to create a new view. 
 Then as can be seen in the photo below you need to name your view.
 
-![whatson-4.png](https://bitbucket.org/repo/zXXabno/images/364041107-whatson-4.png)
+![whatson-4.png](./images/364041107-whatson-4.png)
 
 Click on the `Add tile` button to see and add the tiles of your choice. If a deployed widget contains a tile, either a widget that is created from Nordija or a widget that is created from you, then this tile should be visible in this dropdown. Remember that under the STB tab you can find the tiles with navigation type REMOTE while under the multiscreen tab the ones with TOUCH.
 
 By clicking the three vertical dots in the top right corner of the tile (they are only visible when the view is in edit mode so first you need to click to edit the view) and then edit, you can see and edit useful information such as name and description. Moreover, if the tile contains configuration you will be able to configure it. 
 
-![conf.png](https://bitbucket.org/repo/zXXabno/images/181272017-conf.png)
+![conf.png](./images/181272017-conf.png)
 
 When you finish adding tiles click `Save` to add your view to Discover. You can choose to have as many views as you need for STB and only one for multiscreen, which can contain as many tiles as you need. If you need to remove or add tiles you can always go back and edit the view.
 In general, you can have the same tile in a view more than once. An exception to this rule is the `LiveTVTile` tile which is available for STB and can exist only once per view.
 
-![whatson-5.png](https://bitbucket.org/repo/zXXabno/images/4280210712-whatson-5.png)
+![whatson-5.png](./images/4280210712-whatson-5.png)
 
 [Back to Top](#markdown-header-introduction-to-discover)

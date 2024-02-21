@@ -330,7 +330,7 @@ As we are making a media-info widget as part of this tutorial, we have set-up th
 
 If we reload the tv portal and launch the widget, this is what we should see:
 
-![1.png](https://bitbucket.org/repo/zXXabno/images/154024682-1.png)
+![1.png](./images/154024682-1.png)
 ## 3.2. Adding interactivity: ##
 
 The widget still doesn't do anything, but we're about to change that.
@@ -508,7 +508,7 @@ If you are wondering what all the codes in the bottom (like 0x60x7) are there fo
 If we reload the widget, we should now see the following: (notice that the widget header/subheader in green at the top now matches with the values we defined for the keys `breadcrumb.header` and `breadcrumb.subheader in the language.json file`)
 
 
-![2.png](https://bitbucket.org/repo/zXXabno/images/2693368015-2.png)
+![2.png](./images/2693368015-2.png)
 
 ### 3.2.3 Creating navigate-able panels ###
 
@@ -569,7 +569,7 @@ For demonstrational purpose we will now add some dummy-text to the descriptionPa
   
 If we followed all the steps above correctly, the widget should now look like the image below and we should be able to navigate between our button and the description text:  
 
-![3.png](https://bitbucket.org/repo/zXXabno/images/68832975-3.png)
+![3.png](./images/68832975-3.png)
 
 
 If everything looks as expected, we should now remove the above dummy text from our code again as it is no longer needed.
@@ -662,7 +662,7 @@ this.renderMediaInfo()
 
 If we refresh our widget, it should now look something like this (depending on what program is currently playing):
 
-![4.png](https://bitbucket.org/repo/zXXabno/images/3477937820-4.png)
+![4.png](./images/3477937820-4.png)
 
 ### 3.2.5 Handling remote control key-events in the widget - switching channels ###
 

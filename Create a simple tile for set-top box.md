@@ -61,7 +61,7 @@ DemoTileWidget/
 Inside the `resources` folder we need to add a new folder which we will name `tile-templates` and it will contain all the template images that are used from the tiles in our widget. A template image is just an image that shows the layout of the tile. In our case where we only have one tile and one template we will add to the folder the `DemoTileTemplate.png` image which looks like it shown below.
 This template image will be shown in the ITV administration console once the tile is created.
 
-![tile template.png](https://bitbucket.org/repo/zXXabno/images/4247664557-tile%20template.png)
+![tile template.png](./images/4247664557-tile-template.png)
 
 Finally, another file needs to be added. The file should be called `options.json` and need to be placed inside the `720p` folder. The file should contain an empty object to start with. 
 
@@ -349,7 +349,7 @@ To display the picture in our tile we need to to add the following code to the `
 ```
 The tile we created is shown in the picture below.
 
-![one.jpg](https://bitbucket.org/repo/zXXabno/images/1411731402-one.jpg)
+![one.jpg](./images/1411731402-one.jpg)
 
 ## 6. Add configuration ##
 
@@ -368,7 +368,7 @@ The first configuration we will add is a configuration about the text that appea
 
 In the picture below we can see how configurations look like in the ITV administration console. The user as can be seen can choose from a dropdown the desired text to be added.
 
-![conf.png](https://bitbucket.org/repo/zXXabno/images/181272017-conf.png)
+![conf.png](./images/181272017-conf.png)
 
 First we need to add the following code to the `descriptor.xml` file below the closing of the `<templates>` tag in order to define our configurations. Inside the `<option>` tag we see that there are two tags, the `<text>` tag that contains the text that will appear in the dropdown the ITV administration console whereas the `<value>` tag contains the actual text that will be shown in the tile.
 
@@ -468,7 +468,7 @@ The configurations is a very useful tool for reusing a tile and we can add as a 
 
 In the picture below we can see the same tile used with different configurations three times in a view.
 
-![three.jpg](https://bitbucket.org/repo/zXXabno/images/2831029108-three.jpg)
+![three.jpg](./images/2831029108-three.jpg)
 
 The widget with a tile that we created can be found in the widget creator [script](https://github.com/24i/fokuson-widget-creator/blob/main/readme.md). The type you need to choose is `Tile`. Then of course it needs to be deployed. This code can be used as a template that you can use to build your own widget with tile.
 
